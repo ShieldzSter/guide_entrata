@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A comprehensive HTML5 end-user guide for using Entrata for leasing, resident management, payments, maintenance, collections, reporting, and integrations.">
+  <meta name="theme-color" content="#d71920">
+  <title>Entrata End-User Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">E</span>
+      <div>
+        <span class="brand-title">Entrata End-User Guide</span>
+        <span class="brand-subtitle">HTML5 manual for GitHub Pages</span>
+      </div>
+    </div>
+    <div class="search-shell">
+      <label class="search" for="guideSearch">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.4-4.4m2.4-5.1a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+        <input id="guideSearch" type="search" placeholder="Search this guide" autocomplete="off" aria-controls="searchResults" aria-expanded="false">
+      </label>
+      <div id="searchResults" class="search-results" role="region" aria-label="Search results" aria-live="polite" hidden></div>
+    </div>
+    <div class="toolbar" aria-label="Guide tools">
+      <button id="navToggle" class="tool-button nav-toggle" type="button" aria-controls="guideNav" aria-expanded="true" aria-label="Hide navigation">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      </button>
+      <button id="expandAll" class="tool-button" type="button" aria-label="Expand all details">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <button id="themeToggle" class="tool-button" type="button" aria-label="Toggle dark mode">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a6.8 6.8 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <button id="printButton" class="tool-button" type="button" aria-label="Print guide">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="guideNav" class="sidebar" aria-label="Guide navigation">
+      <div class="nav-panel-header">
+        <span>Guide Navigation</span>
+        <small>Sort and browse by section</small>
+      </div>
+      <div class="nav-sort" role="group" aria-label="Sort navigation">
+        <button class="active" type="button" data-nav-sort="section">Section</button>
+        <button type="button" data-nav-sort="title">Title A-Z</button>
+      </div>
+      <nav id="guideNavList">
+        <div class="nav-group" data-nav-group="Start">
+          <h2>Start</h2>
+          <a href="#overview" data-title="Overview" data-section="Start" title="Overview">Overview</a>
+          <a href="#quick-start" data-title="Quick Start" data-section="Start" title="Quick Start">Quick Start</a>
+          <a href="#before-you-begin" data-title="Before You Begin" data-section="Start" title="Before You Begin">Before You Begin</a>
+          <a href="#navigation" data-title="Login and Navigation" data-section="Start" title="Login and Navigation">Login and Navigation</a>
+        </div>
+        <div class="nav-group" data-nav-group="Leasing">
+          <h2>Leasing</h2>
+          <a href="#dashboard" data-title="Dashboard and Daily Work" data-section="Leasing" title="Dashboard and Daily Work">Dashboard and Daily Work</a>
+          <a href="#leads" data-title="Leads, Tours, and Quotes" data-section="Leasing" title="Leads, Tours, and Quotes">Leads, Tours, and Quotes</a>
+          <a href="#applications" data-title="Applications and Screening" data-section="Leasing" title="Applications and Screening">Applications and Screening</a>
+          <a href="#leases" data-title="Leases and Move-ins" data-section="Leasing" title="Leases and Move-ins">Leases and Move-ins</a>
+        </div>
+        <div class="nav-group" data-nav-group="Resident Operations">
+          <h2>Resident Operations</h2>
+          <a href="#residents" data-title="Residents and Ledgers" data-section="Resident Operations" title="Residents and Ledgers">Residents and Ledgers</a>
+          <a href="#portal" data-title="ResidentPortal" data-section="Resident Operations" title="ResidentPortal">ResidentPortal</a>
+          <a href="#maintenance" data-title="Maintenance Work Orders" data-section="Resident Operations" title="Maintenance Work Orders">Maintenance Work Orders</a>
+          <a href="#collections" data-title="Collections" data-section="Resident Operations" title="Collections">Collections</a>
+        </div>
+        <div class="nav-group" data-nav-group="Manage">
+          <h2>Manage</h2>
+          <a href="#accounting" data-title="Accounting and Purchasing" data-section="Manage" title="Accounting and Purchasing">Accounting and Purchasing</a>
+          <a href="#reporting" data-title="Search and Reporting" data-section="Manage" title="Search and Reporting">Search and Reporting</a>
+          <a href="#mobile" data-title="Mobile and SiteTablet" data-section="Manage" title="Mobile and SiteTablet">Mobile and SiteTablet</a>
+          <a href="#integrations" data-title="Integrations and App Store" data-section="Manage" title="Integrations and App Store">Integrations and App Store</a>
+        </div>
+        <div class="nav-group" data-nav-group="Reference">
+          <h2>Reference</h2>
+          <a href="#troubleshooting" data-title="Troubleshooting" data-section="Reference" title="Troubleshooting">Troubleshooting</a>
+          <a href="#glossary" data-title="Glossary" data-section="Reference" title="Glossary">Glossary</a>
+          <a href="#governance" data-title="Governance" data-section="Reference" title="Governance">Governance</a>
+        </div>
+      </nav>
+    </aside>
+
+    <main id="main" class="content">
+      <section id="overview" class="hero guide-section">
+        <div class="hero-copy">
+          <p class="section-label">Property operations manual</p>
+          <h1>Entrata End-User Guide</h1>
+          <p class="lead">A practical guide for team members who use Entrata to manage leads, applications, leases, residents, payments, maintenance requests, collections activity, reporting, and integrations.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#quick-start">Start with the lifecycle</a>
+          </div>
+          <div class="notice">
+            <strong>Important:</strong> Entrata is configurable. Menu names, roles, approval routing, documents, screening rules, charges, integrations, and resident-facing options can vary by company and property. Use this guide as a baseline and align it with your internal operating procedures.
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/entrata-workflow.svg" alt="Synthetic illustration of the Entrata resident lifecycle from lead to renewal">
+          <figcaption>The resident lifecycle connects lead intake, leasing, application review, move-in, account service, maintenance, collections, reporting, and renewal activity.</figcaption>
+        </figure>
+      </section>
+
+      <section id="quick-start" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Start here</p>
+          <h2>Quick Start: The Resident Lifecycle</h2>
+          <p>Most Entrata work starts with a lead or resident request and ends when the next action is clearly documented. Good records connect leasing, onsite operations, maintenance, accounting, and resident service.</p>
+        </div>
+
+        <div class="workflow-explorer" aria-labelledby="workflowExplorerTitle">
+          <div>
+            <h3 id="workflowExplorerTitle">Clickable Process Workflow</h3>
+            <p>Click each hotspot to see what the learner should know before moving to the next step.</p>
+          </div>
+          <div class="workflow-map" aria-label="Interactive Entrata resident lifecycle workflow">
+            <button type="button" class="hotspot active" data-hotspot="lead"><span>1</span>Lead</button>
+            <button type="button" class="hotspot" data-hotspot="tour"><span>2</span>Tour</button>
+            <button type="button" class="hotspot" data-hotspot="apply"><span>3</span>Apply</button>
+            <button type="button" class="hotspot" data-hotspot="lease"><span>4</span>Lease</button>
+            <button type="button" class="hotspot" data-hotspot="movein"><span>5</span>Move-in</button>
+            <button type="button" class="hotspot" data-hotspot="service"><span>6</span>Service</button>
+            <button type="button" class="hotspot" data-hotspot="report"><span>7</span>Report</button>
+          </div>
+          <article class="workflow-detail" aria-live="polite">
+            <span id="workflowStepNumber">Step 1</span>
+            <h4 id="workflowStepTitle">Capture the lead</h4>
+            <p id="workflowStepText">Record the prospect, source, preferred unit type, budget, move-in timing, communication preference, and next action. Clean lead data keeps follow-up queues and conversion reports useful.</p>
+          </article>
+        </div>
+
+        <div class="role-tabs interactive-panel" aria-labelledby="roleTabsTitle">
+          <div class="interactive-copy">
+            <p class="mini-label">Choose a daily lens</p>
+            <h3 id="roleTabsTitle">Role-Based Daily View</h3>
+            <p>Each team sees the same resident lifecycle from a different angle. Use the tabs to focus on the records, checks, and handoffs that matter most for that role.</p>
+          </div>
+          <div class="tab-buttons" role="tablist" aria-label="Role views">
+            <button class="active" type="button" data-role-tab="leasing">Leasing</button>
+            <button type="button" data-role-tab="resident">Resident Services</button>
+            <button type="button" data-role-tab="maintenance">Maintenance</button>
+            <button type="button" data-role-tab="manager">Manager</button>
+          </div>
+          <article class="role-panel" aria-live="polite">
+            <span id="rolePanelEyebrow">Leasing</span>
+            <h4 id="rolePanelTitle">Keep the prospect pipeline clean</h4>
+            <p id="rolePanelText">Leasing users protect the top of the lifecycle. The goal is to turn every inquiry into a complete, searchable, reportable record with a clear next step.</p>
+            <ul id="rolePanelList">
+              <li>Search before creating a new guest card or applicant.</li>
+              <li>Keep source, preferences, quote, tour, and follow-up dates current.</li>
+              <li>Move to application only when the prospect understands pricing, terms, fees, and availability.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="quick-grid">
+          <article>
+            <h3>If you are a leasing user</h3>
+            <ul class="checklist">
+              <li><label><input type="checkbox"> Confirm lead source, unit preferences, move-in date, and contact preference.</label></li>
+              <li><label><input type="checkbox"> Log meaningful notes after each call, message, tour, or follow-up.</label></li>
+              <li><label><input type="checkbox"> Quote only available units and lease terms that match current pricing rules.</label></li>
+              <li><label><input type="checkbox"> Review application status, screening, documents, and fees before creating a lease.</label></li>
+              <li><label><input type="checkbox"> Keep the next action current so no prospect falls out of the pipeline.</label></li>
+            </ul>
+          </article>
+          <article>
+            <h3>If you are an operations user</h3>
+            <ul class="checklist">
+              <li><label><input type="checkbox"> Use the dashboard to work aging tasks, messages, approvals, and exceptions.</label></li>
+              <li><label><input type="checkbox"> Verify resident balances and documents before changing account activity.</label></li>
+              <li><label><input type="checkbox"> Assign, update, and close work orders with accurate notes and evidence.</label></li>
+              <li><label><input type="checkbox"> Review collections activity using approved company language and timing.</label></li>
+              <li><label><input type="checkbox"> Escalate data corrections instead of creating duplicate residents, units, or charges.</label></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="before-you-begin" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Access and expectations</p>
+          <h2>Before You Begin</h2>
+          <p>Entrata can hold sensitive prospect, applicant, resident, financial, maintenance, and vendor data. Work only in records you are authorized to access.</p>
+        </div>
+        <div class="callout-grid">
+          <article class="callout">
+            <h3>Know your role</h3>
+            <p>Your access may be limited by property, portfolio, job function, or module. If a menu or action is missing, confirm whether your role should have it before requesting changes.</p>
+          </article>
+          <article class="callout">
+            <h3>Protect resident data</h3>
+            <p>Do not place Social Security numbers, full payment details, medical information, or private dispute details in general notes unless your policy explicitly allows it.</p>
+          </article>
+          <article class="callout">
+            <h3>Use one source of truth</h3>
+            <p>Keep lead, resident, ledger, document, and work order updates inside Entrata. Avoid side spreadsheets for operational status unless they are approved controls.</p>
+          </article>
+        </div>
+        <details open>
+          <summary>Minimum information to work cleanly</summary>
+          <ul>
+            <li>Correct property and unit.</li>
+            <li>Correct prospect, applicant, or resident record.</li>
+            <li>Accurate dates, statuses, amounts, and contacts.</li>
+            <li>Required documents, notes, photos, or approvals.</li>
+            <li>A clear next action and owner.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="navigation" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Orientation</p>
+          <h2>Login and Navigation</h2>
+          <p>Most users sign in through a company URL or single sign-on, then select the property, dashboard, or module that matches their work. Your company may rename modules or restrict access.</p>
+        </div>
+        <div class="two-column">
+          <div>
+            <h3>Navigation habits</h3>
+            <p>Start from the dashboard or task queue, verify the property context, search for the correct person or unit, and open the record from the most relevant module. Use browser tabs carefully because account and property context can change.</p>
+          </div>
+          <div>
+            <h3>Search habits</h3>
+            <p>Search by exact resident name, prospect name, unit, application, work order, phone number, or email when available. If you cannot find a record, check spelling, prior names, transfer status, and archived or inactive records before creating a duplicate.</p>
+          </div>
+        </div>
+        <details>
+          <summary>Common navigation issues</summary>
+          <p>If a page appears empty, confirm property selection, date filters, assigned-to filters, role permissions, and whether the record is archived, canceled, transferred, or resident-facing only.</p>
+        </details>
+        <figure class="section-art screenshot-figure">
+          <img src="assets/screenshots/resident-search-results.jpg" alt="Sanitized Entrata screenshot showing global search results with the Residents tab selected">
+          <figcaption>Sanitized training screenshot: search results can return leads, applicants, residents, work orders, payments, reports, and vendors. Open the matching record instead of creating a duplicate.</figcaption>
+        </figure>
+        <div class="image-hotspot interactive-panel" aria-labelledby="searchHotspotTitle">
+          <div class="interactive-copy">
+            <p class="mini-label">Search review</p>
+            <h3 id="searchHotspotTitle">Resident Search Hotspots</h3>
+            <p>Click a marker to review what to confirm before opening a result or creating a new record.</p>
+          </div>
+          <div class="hotspot-image">
+            <img src="assets/screenshots/resident-search-results.jpg" alt="Sanitized Entrata resident search result view with clickable training markers">
+            <button class="pin active" type="button" style="--x: 82%; --y: 12%;" data-image-hotspot="search">Search</button>
+            <button class="pin" type="button" style="--x: 47%; --y: 22%;" data-image-hotspot="type">Type</button>
+            <button class="pin" type="button" style="--x: 34%; --y: 82%;" data-image-hotspot="row">Row</button>
+            <button class="pin" type="button" style="--x: 52%; --y: 50%;" data-image-hotspot="filters">Filters</button>
+          </div>
+          <article class="image-hotspot-detail" aria-live="polite">
+            <span id="hotspotEyebrow">Global search</span>
+            <h4 id="hotspotTitle">Use enough information to avoid duplicates</h4>
+            <p id="hotspotText">Search with the most specific details you have: full name, phone, email, unit, application, or work order number. If the record is not obvious, check the result type and property before creating anything new.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="dashboard" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Daily work</p>
+          <h2>Dashboard and Daily Work</h2>
+          <p>The dashboard is the starting point for task-driven work: leads, applications, move-ins, notices, delinquency, maintenance, resident messages, expiring leases, and operational metrics.</p>
+        </div>
+        <figure class="section-art">
+          <img src="assets/entrata-dashboard.svg" alt="Synthetic training screenshot of an Entrata-style dashboard with task queues and metrics">
+          <figcaption>Synthetic training screenshot. Replace with a sanitized screenshot from your property if you have permission.</figcaption>
+        </figure>
+        <div class="decision">
+          <h3>How to work the dashboard</h3>
+          <div class="decision-grid">
+            <article>
+              <h4>Start with aging work</h4>
+              <p>Prioritize overdue tasks, unanswered messages, unassigned work orders, pending applications, and move-ins due soon.</p>
+            </article>
+            <article>
+              <h4>Confirm filters</h4>
+              <p>Check property, team, date range, status, and ownership filters before assuming a metric is wrong.</p>
+            </article>
+            <article>
+              <h4>Document completion</h4>
+              <p>Closing a task should leave a clear record of who acted, what changed, and what follow-up remains.</p>
+            </article>
+          </div>
+        </div>
+        <details>
+          <summary>Daily dashboard triage routine</summary>
+          <ol class="steps">
+            <li>Check property and team filters before reading the queue counts.</li>
+            <li>Clear urgent safety, move-in, application, and payment exceptions first.</li>
+            <li>Assign unowned work so every item has a responsible person.</li>
+            <li>Record the decision, result, or next action before leaving the task.</li>
+            <li>Re-run the dashboard after major updates so the team is not working stale counts.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section id="leads" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Leasing pipeline</p>
+          <h2>Leads, Tours, and Quotes</h2>
+          <p>Leasing activity should make the prospect journey clear: how the lead arrived, what the prospect wants, what was offered, and what happens next.</p>
+        </div>
+        <figure class="section-art">
+          <img src="assets/entrata-leasing.svg" alt="Synthetic training screenshot of an Entrata-style leasing center with prospect card and quote">
+          <figcaption>Synthetic training screenshot for the lead, tour, quote, and follow-up workflow.</figcaption>
+        </figure>
+        <div class="interactive-panel elise-panel" aria-labelledby="eliseTitle">
+          <div class="interactive-copy">
+            <p class="mini-label">Automated lead intake</p>
+            <h3 id="eliseTitle">Elise AI Guest Cards and Tour Scheduling</h3>
+            <p>When Elise AI is configured with Entrata, it can respond to prospect inquiries, gather qualifying details, create or update guest cards, and schedule tours based on availability rules exposed to the integration.</p>
+          </div>
+          <div class="automation-flow" aria-label="Elise AI to Entrata workflow">
+            <article>
+              <span>1</span>
+              <h4>Prospect starts the conversation</h4>
+              <p>Elise may collect name, contact details, desired move-in date, bedroom type, budget, pets, and preferred tour timing through chat, SMS, email, or web lead channels.</p>
+            </article>
+            <article>
+              <span>2</span>
+              <h4>Entrata guest card is created</h4>
+              <p>The integration can pass the lead into Entrata with source, preferences, notes, and contact information so staff see the prospect in normal leasing queues.</p>
+            </article>
+            <article>
+              <span>3</span>
+              <h4>Tour is scheduled from availability</h4>
+              <p>If tour scheduling is enabled, Elise uses configured availability, leasing hours, appointment types, and property rules to place a tour on the calendar.</p>
+            </article>
+            <article>
+              <span>4</span>
+              <h4>Staff reviews and follows up</h4>
+              <p>Leasing staff should review the guest card, appointment, AI notes, contact consent, and unit preferences before the tour or next outreach.</p>
+            </article>
+          </div>
+          <details>
+            <summary>Staff checks for AI-created guest cards</summary>
+            <ul>
+              <li>Confirm the guest card did not duplicate an existing lead, applicant, or resident.</li>
+              <li>Verify source, preferred property, unit type, budget, move-in window, and contact preference.</li>
+              <li>Review the scheduled tour date, appointment owner, tour type, and property calendar capacity.</li>
+              <li>Read AI conversation notes for special requests, accessibility needs, roommate questions, pets, parking, or guarantor concerns.</li>
+              <li>Correct incomplete fields and document any human follow-up so reporting stays reliable.</li>
+            </ul>
+          </details>
+        </div>
+        <details open>
+          <summary>Create or update a lead</summary>
+          <ol class="steps">
+            <li>Search first to avoid duplicate prospect records.</li>
+            <li>Capture name, contact information, source, desired unit type, budget, pet needs, and move-in timing.</li>
+            <li>Add notes that explain the prospect's decision criteria and questions.</li>
+            <li>Schedule the next action: call, email, SMS, tour, quote, application, or close reason.</li>
+            <li>Update status after each interaction so pipeline reports stay accurate.</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Quote good practice</summary>
+          <p>Quote the correct unit, term, rent, fees, concessions, deposit requirements, and expiration. If pricing changes, create a new approved quote rather than relying on an old message.</p>
+        </details>
+        <details>
+          <summary>When to close or nurture a lead</summary>
+          <p>Close a lead only when the prospect is no longer active, selected another property, is unqualified under approved policy, or requested no further contact. Nurture a lead when the prospect still has intent but needs a later move-in date, a different unit type, roommate coordination, guarantor details, or manager follow-up.</p>
+        </details>
+      </section>
+
+      <section id="applications" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Application review</p>
+          <h2>Applications and Screening</h2>
+          <p>Application work typically combines applicant information, identity checks, screening results, fees, documents, and policy decisions. Your company should define exactly who can approve, conditionally approve, deny, or request more information.</p>
+        </div>
+        <div class="approval-panel">
+          <article>
+            <h3>Review checklist</h3>
+            <ul>
+              <li>Applicant and co-applicant information is complete.</li>
+              <li>Required application fees and deposits are posted or pending according to policy.</li>
+              <li>Screening result, conditions, guarantor needs, and adverse action steps are handled by authorized users.</li>
+              <li>Required documents are attached and legible.</li>
+              <li>Lease terms match the approved application and quote.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>What to watch</h3>
+            <p>Never override screening, income, identity, occupancy, or fair housing controls without documented authority. Notes should be factual, professional, and consistent with company policy.</p>
+          </article>
+        </div>
+        <figure class="section-art screenshot-figure">
+          <img src="assets/screenshots/lease-generation.jpg" alt="Sanitized Entrata screenshot showing an approved application ready for lease generation">
+          <figcaption>Sanitized training screenshot: an approved application can move into lease generation only after fees, screening conditions, residents, dates, and unit details match policy.</figcaption>
+        </figure>
+        <details open>
+          <summary>Move an application forward</summary>
+          <ol class="steps">
+            <li>Open the application from the applicant, lead, or dashboard queue.</li>
+            <li>Confirm all applicants are attached to the correct unit and property.</li>
+            <li>Review missing items, screening status, and required fees.</li>
+            <li>Resolve conditions, documents, or comments before lease generation.</li>
+            <li>Update status only when the application is ready for the next step.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section id="leases" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Move-in readiness</p>
+          <h2>Leases and Move-ins</h2>
+          <p>Lease generation and move-in work should align the approved application, pricing, unit, dates, addenda, signatures, deposits, utilities, insurance, and resident account setup.</p>
+        </div>
+        <div class="quick-grid">
+          <article>
+            <h3>Before sending the lease</h3>
+            <p>Verify unit, lease term, rent, fees, concessions, occupants, pets, vehicles, deposits, guarantors, addenda, and document package. Escalate mismatches before sending signatures.</p>
+          </article>
+          <article>
+            <h3>Before move-in</h3>
+            <p>Confirm signed documents, move-in money, insurance, utilities, keys or access credentials, inspection status, and resident portal setup. Do not mark move-in complete until your company criteria are met.</p>
+          </article>
+        </div>
+        <div class="screenshot-slots" aria-label="Lease and document screenshots">
+          <article class="screenshot-card">
+            <img src="assets/screenshots/add-document-modal.jpg" alt="Sanitized Entrata screenshot of the Add Document modal for e-sign documents">
+            <span>Screenshot</span>
+            <strong>Add a document</strong>
+            <p>Use the document modal to select the approved document type and route electronic signatures when your workflow requires it.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/screenshots/resident-documents-list.jpg" alt="Sanitized Entrata screenshot of the resident Documents tab with document rows">
+            <span>Screenshot</span>
+            <strong>Review documents</strong>
+            <p>Confirm which documents are resident-facing, signed, pending, uploaded, or missing before moving the lease or move-in forward.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/screenshots/resident-ledger.jpg" alt="Sanitized Entrata screenshot of a resident financial ledger">
+            <span>Screenshot</span>
+            <strong>Check ledger setup</strong>
+            <p>Review balances, deposits, charges, credits, and pending activity before marking move-in tasks complete.</p>
+          </article>
+        </div>
+        <div class="media-tabs interactive-panel" aria-labelledby="videoDemoTitle">
+          <div class="interactive-copy">
+            <p class="mini-label">Optional video practice</p>
+            <h3 id="videoDemoTitle">Leasing and Calendar Walkthroughs</h3>
+            <p>Use the videos to connect the written steps to the rhythm of real leasing work: appointments, record updates, documents, and move-in handoffs.</p>
+          </div>
+          <div class="tab-buttons" role="tablist" aria-label="Video walkthroughs">
+            <button class="active" type="button" data-media-tab="leasing-video">Leasing workflow</button>
+            <button type="button" data-media-tab="calendar-video">Calendar demo</button>
+          </div>
+          <div class="video-panel active" data-media-panel="leasing-video">
+            <video class="training-video" controls preload="metadata" src="assets/videos/entrata-leasing-workflow-casey.mp4"></video>
+            <div>
+              <h4>What to watch for</h4>
+              <ul>
+                <li>Where the user confirms record context before taking action.</li>
+                <li>How the next action is captured so another team member can continue the work.</li>
+                <li>Which lease, document, or applicant details should be reviewed before the workflow advances.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="video-panel" data-media-panel="calendar-video" hidden>
+            <video class="training-video" controls preload="metadata" src="assets/videos/entrata-calendar-demo.mp4"></video>
+            <div>
+              <h4>What to watch for</h4>
+              <ul>
+                <li>How appointments connect to lead follow-up and daily coverage.</li>
+                <li>Where timing, owner, and notes reduce missed tours or duplicate outreach.</li>
+                <li>How calendar activity should be reconciled with the prospect or resident record.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <details>
+          <summary>Move-in checklist example</summary>
+          <ol class="steps">
+            <li>Confirm lease package is fully signed and countersigned.</li>
+            <li>Verify all deposits, fees, and first charges are correct on the ledger.</li>
+            <li>Confirm unit readiness and make-ready completion.</li>
+            <li>Activate portal access and communication preferences.</li>
+            <li>Document key release, access device issue, and resident-facing instructions.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section id="residents" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Resident account</p>
+          <h2>Residents and Ledgers</h2>
+          <p>The resident profile connects contact information, lease details, documents, messages, work orders, payments, charges, credits, balances, and renewal activity.</p>
+        </div>
+        <figure class="section-art screenshot-figure">
+          <img src="assets/screenshots/resident-ledger.jpg" alt="Sanitized Entrata screenshot showing a resident ledger and account summary">
+          <figcaption>Sanitized training screenshot: resident account views connect lease status, balances, ledger activity, documents, and activity notes.</figcaption>
+        </figure>
+        <div class="two-column">
+          <div>
+            <h3>Read the account before acting</h3>
+            <p>Review lease status, current balance, pending payments, deposits, concessions, notices, messages, documents, and open work orders before answering resident questions.</p>
+          </div>
+          <div>
+            <h3>Keep notes useful</h3>
+            <p>Notes should state what happened, who requested it, what you did, and what follows next. Avoid emotional language, unsupported claims, or sensitive data that belongs in restricted documents.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="portal" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Resident self-service</p>
+          <h2>ResidentPortal</h2>
+          <p>ResidentPortal gives residents a self-service path for payments, maintenance requests, documents, messages, announcements, and account information when enabled by the company.</p>
+        </div>
+        <figure class="section-art">
+          <img src="assets/entrata-resident-portal.svg" alt="Synthetic training screenshot of a resident portal with payments, maintenance, documents, and messages">
+          <figcaption>Synthetic training screenshot for resident-facing self-service features.</figcaption>
+        </figure>
+        <div class="callout-grid">
+          <article class="callout">
+            <h3>Payments</h3>
+            <p>Residents may be able to make one-time payments, set up autopay, review balances, and see payment confirmations. Staff should check pending payments before changing balances.</p>
+          </article>
+          <article class="callout">
+            <h3>Maintenance</h3>
+            <p>Residents may submit service requests with descriptions, permissions to enter, photos, pets, and preferred contact details. Staff should avoid closing requests without clear resolution notes.</p>
+          </article>
+          <article class="callout">
+            <h3>Messages and documents</h3>
+            <p>Resident-facing documents and messages should be approved, accurate, and written in company voice. Confirm the audience before publishing anything broadly.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="maintenance" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Service requests</p>
+          <h2>Maintenance Work Orders</h2>
+          <p>Maintenance records should show the request, priority, permission to enter, photos, assignment, parts, labor, notes, completion, and resident communication.</p>
+        </div>
+        <figure class="section-art screenshot-figure">
+          <img src="assets/facilities/resident-maintenance-requests.jpg" alt="Entrata resident maintenance requests training artwork with mobile checklist and tools">
+          <figcaption>Training artwork: resident maintenance requests become usable work only when the request is categorized, assigned, updated, and documented through completion.</figcaption>
+        </figure>
+        <figure class="section-art screenshot-figure">
+          <img src="assets/screenshots/resident-profile-maintenance.jpg" alt="Sanitized Entrata screenshot showing the resident profile Maintenance tab and work order list">
+          <figcaption>Sanitized training screenshot: the resident profile Maintenance tab shows related work orders, request origin, problem/location, assignment, status, and schedule details.</figcaption>
+        </figure>
+        <div class="screenshot-slots" aria-label="Maintenance screenshots">
+          <article class="screenshot-card">
+            <img src="assets/screenshots/make-ready-board.jpg" alt="Sanitized Entrata screenshot of the Make Ready work order queue">
+            <span>Screenshot</span>
+            <strong>Make ready queue</strong>
+            <p>Use make-ready status to track units that need cleaning, inspection, repair, assignment, or scheduling before move-in.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/screenshots/bulk-update-work-orders.jpg" alt="Sanitized Entrata screenshot of bulk work order status update options">
+            <span>Screenshot</span>
+            <strong>Bulk update status</strong>
+            <p>Bulk updates can save time, but review each order first when requirements, assignments, notes, or resident communication differ.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/screenshots/work-order-status-menu.jpg" alt="Sanitized Entrata screenshot of work order status choices">
+            <span>Screenshot</span>
+            <strong>Status choices</strong>
+            <p>Choose statuses that reflect the actual state: new, open, awaiting parts, completed, cancelled, duplicate, on hold, or awaiting vendor.</p>
+          </article>
+          <article class="screenshot-card">
+            <img class="tall-shot" src="assets/screenshots/inspection-mobile.jpg" alt="Sanitized Entrata mobile inspection screenshots with pass fail options and photo upload">
+            <span>Screenshot</span>
+            <strong>Mobile inspections</strong>
+            <p>Mobile inspections are useful for onsite notes, photos, pass/fail items, and completion evidence while the condition is still visible.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/facilities/work-order-assignments.jpg" alt="Entrata work order assignment training screenshot">
+            <span>Screenshot</span>
+            <strong>Assign work orders</strong>
+            <p>Assignments should show whether the request belongs with an employee, vendor, scheduled date, or due date.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/facilities/work-order-statuses.jpg" alt="Entrata work order status training screenshot">
+            <span>Screenshot</span>
+            <strong>Update status</strong>
+            <p>Status menus help teams communicate whether work is new, open, waiting, completed, cancelled, duplicated, or on hold.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/facilities/updating-work-order.jpg" alt="Entrata updating work order training screenshot">
+            <span>Screenshot</span>
+            <strong>Update the order</strong>
+            <p>Use problem details, status, visibility, notes, attachments, expenses, and history to keep the record complete.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/facilities/work-orders-maintenance.gif" alt="Animated Entrata maintenance work orders example">
+            <span>Animated example</span>
+            <strong>Work order queue</strong>
+            <p>The maintenance queue should be reviewed by priority, age, assignment, status, due date, and resident impact.</p>
+          </article>
+          <article class="screenshot-card">
+            <img src="assets/facilities/facilities-offline.gif" alt="Animated Entrata Facilities offline mode example">
+            <span>Animated example</span>
+            <strong>Offline mode</strong>
+            <p>Offline workflows require users to sync once they are connected again so notes, photos, and status changes reach Entrata.</p>
+          </article>
+        </div>
+        <div class="status-simulator interactive-panel" aria-labelledby="statusSimulatorTitle">
+          <div class="interactive-copy">
+            <p class="mini-label">Status practice</p>
+            <h3 id="statusSimulatorTitle">Work Order Status Decision Helper</h3>
+            <p>Select a status to see when it fits and what should be documented before saving the update.</p>
+          </div>
+          <div class="status-choice-grid" role="group" aria-label="Work order status choices">
+            <button class="status-choice active" type="button" data-status-choice="new">New</button>
+            <button class="status-choice" type="button" data-status-choice="open">Open</button>
+            <button class="status-choice" type="button" data-status-choice="parts">Awaiting Parts</button>
+            <button class="status-choice" type="button" data-status-choice="vendor">Awaiting Vendor</button>
+            <button class="status-choice" type="button" data-status-choice="hold">On Hold</button>
+            <button class="status-choice" type="button" data-status-choice="complete">Completed</button>
+            <button class="status-choice" type="button" data-status-choice="cancel">Cancelled</button>
+          </div>
+          <article class="status-detail" aria-live="polite">
+            <span id="statusDetailEyebrow">New</span>
+            <h4 id="statusDetailTitle">Request received, not yet worked</h4>
+            <p id="statusDetailText">Use New when the request has been created but has not been assigned or started. Confirm category, priority, resident permission, photos, and safety concerns before dispatch.</p>
+          </article>
+        </div>
+        <div class="inspection-flow-grid" aria-label="Inspection and make-ready flow graphics">
+          <figure class="section-art screenshot-figure">
+            <img src="assets/facilities/move-in-inspection-flow.jpg" alt="Move-in inspection workflow graphic">
+            <figcaption>Move-in inspection flow: resident completion, manager review, and approval should be tracked before the inspection is considered closed.</figcaption>
+          </figure>
+          <figure class="section-art screenshot-figure">
+            <img src="assets/facilities/move-out-inspection-flow.jpg" alt="Move-out inspection and make-ready workflow graphic">
+            <figcaption>Move-out inspection flow: damage, repairs, costs, cleaning, assignments, and make-ready completion should be documented before the next move-in date.</figcaption>
+          </figure>
+        </div>
+        <div class="media-tabs interactive-panel facilities-library" aria-labelledby="facilitiesVideoTitle">
+          <div class="interactive-copy">
+            <p class="mini-label">Facilities media practice</p>
+            <h3 id="facilitiesVideoTitle">Facilities Video Library</h3>
+            <p>Use these short demos when training maintenance users. Each tab groups videos by the workflow decision the learner is practicing.</p>
+          </div>
+          <div class="tab-buttons" role="tablist" aria-label="Facilities video topics">
+            <button class="active" type="button" data-media-tab="facilities-orientation">Orientation</button>
+            <button type="button" data-media-tab="facilities-create">Create</button>
+            <button type="button" data-media-tab="facilities-update">Assign and update</button>
+            <button type="button" data-media-tab="facilities-makeready">Make-ready</button>
+            <button type="button" data-media-tab="facilities-inspections">Inspections and offline</button>
+          </div>
+          <div class="video-panel library-panel active" data-media-panel="facilities-orientation">
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/entrata-facilities-intro.mp4"></video>
+              <h4>Entrata Facilities intro</h4>
+              <p>Use as the starting demo for facilities users who need to understand where work orders, make-ready, inspections, and offline tools fit.</p>
+            </article>
+            <article class="video-card">
+              <img src="assets/facilities/navigate-make-ready.gif" alt="Animated example for navigating to make-ready">
+              <h4>Navigate to make-ready</h4>
+              <p>Shows how the make-ready board is reached from the operational dashboard and why property context matters.</p>
+            </article>
+          </div>
+          <div class="video-panel library-panel" data-media-panel="facilities-create" hidden>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/resident-submit-maintenance-requests.mp4"></video>
+              <h4>Resident submits a maintenance request</h4>
+              <p>Shows the resident-facing intake path so onsite teams understand what information may arrive from ResidentPortal.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/creating-work-order-overview.mp4"></video>
+              <h4>Creating a work order overview</h4>
+              <p>Use as a quick orientation before comparing the dashboard, residents tab, and facilities app entry paths.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/creating-work-order-entrata-dashboard.mp4"></video>
+              <h4>Create from the Entrata dashboard</h4>
+              <p>Practice creating work from dashboard queues while keeping the property, category, priority, and owner clear.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/creating-work-order-residents-tab.mp4"></video>
+              <h4>Create from the residents tab</h4>
+              <p>Use when the work starts from a resident profile and the user must confirm the unit, lease status, and contact context.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/creating-work-order-facilities-app.mp4"></video>
+              <h4>Create from the Facilities app</h4>
+              <p>Shows how field users can create requests while capturing the details needed for assignment and follow-up.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/create-work-order-dashboard.mp4"></video>
+              <h4>Create from the dashboard</h4>
+              <p>Practice creating a work order from dashboard work queues while preserving property, priority, and assignment context.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/create-work-order-residentportal.mp4"></video>
+              <h4>Create from ResidentPortal</h4>
+              <p>Use when teaching how resident-submitted requests become work order records with resident-facing details.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/create-work-order-site-tablet.mp4"></video>
+              <h4>Create from SiteTablet</h4>
+              <p>Use when the field team needs to create requests away from a desktop while still capturing useful notes and location details.</p>
+            </article>
+          </div>
+          <div class="video-panel library-panel" data-media-panel="facilities-update" hidden>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/reviewing-work-orders.mp4"></video>
+              <h4>Reviewing work orders</h4>
+              <p>Use for learners who need to scan open, suspended, aging, and assigned work before deciding what to update.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/track-work-order-statuses.mp4"></video>
+              <h4>Track work order statuses</h4>
+              <p>Shows how status tracking helps the team distinguish active work, blockers, resident updates, and closeout.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/work-order-priorities.mp4"></video>
+              <h4>Work order priorities</h4>
+              <p>Use when teaching how urgency, safety, resident impact, and scheduled timing should influence queue handling.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/work-order-resident-visibility.mp4"></video>
+              <h4>Resident visibility</h4>
+              <p>Explains why resident-facing visibility should match company policy and the message the team intends to send.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/work-order-assignments.mp4"></video>
+              <h4>Work order assignments</h4>
+              <p>Shows how to assign requests to an employee or vendor and why schedule and due dates should be clear.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/work-order-statuses.mp4"></video>
+              <h4>Work order statuses</h4>
+              <p>Use with the status decision helper above so learners connect each status to documentation expectations.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/updating-work-order.mp4"></video>
+              <h4>Updating a work order</h4>
+              <p>Demonstrates how record updates, visibility, notes, and history support resident service and audits.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/go-codes-completing.mp4"></video>
+              <h4>Go codes and completion</h4>
+              <p>Use where coded completion details are part of your company's maintenance closeout process.</p>
+            </article>
+          </div>
+          <div class="video-panel library-panel" data-media-panel="facilities-makeready" hidden>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/reviewing-make-ready-history.mp4"></video>
+              <h4>Reviewing make-ready history</h4>
+              <p>Use to show how prior activity, inspection findings, and notes explain why a unit is or is not ready.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/updating-make-ready-assignment.mp4"></video>
+              <h4>Updating make-ready assignment</h4>
+              <p>Shows how ownership changes should be documented when tasks move between employees, teams, or vendors.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/updating-make-ready-status.mp4"></video>
+              <h4>Updating make-ready status</h4>
+              <p>Use when teaching how blockers, due dates, completion evidence, and move-in timing affect status choices.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/printing-make-ready-punch-list.mp4"></video>
+              <h4>Printing a make-ready punch list</h4>
+              <p>Use for teams that still need printed checklists while preserving updates and completion notes in Entrata.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/managing-make-ready-board.mp4"></video>
+              <h4>Managing the make-ready board</h4>
+              <p>Use for supervisors who need to see how make-ready status, assignments, blockers, and move-in deadlines connect.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/completing-make-ready-workflow.mp4"></video>
+              <h4>Completing make-ready workflow</h4>
+              <p>Shows how task completion should connect to the operational readiness decision before move-in.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/completing-make-ready.mp4"></video>
+              <h4>Completing make-ready</h4>
+              <p>Shows the closeout mindset for completing make-ready tasks before the next resident move-in date.</p>
+            </article>
+          </div>
+          <div class="video-panel library-panel" data-media-panel="facilities-inspections" hidden>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/completing-inspections.mp4"></video>
+              <h4>Completing inspections</h4>
+              <p>Use with move-in, move-out, and recurring inspection learners who need to attach notes, photos, and findings.</p>
+            </article>
+            <article class="video-card">
+              <video class="training-video" controls preload="metadata" src="assets/videos/facilities/offline-mode-facilities.mp4"></video>
+              <h4>Offline mode</h4>
+              <p>Use for field teams who may lose connectivity and need to understand what must sync afterward.</p>
+            </article>
+          </div>
+        </div>
+        <details open>
+          <summary>Create or update a work order</summary>
+          <ol class="steps">
+            <li>Confirm the correct property, unit, resident, location, category, and priority.</li>
+            <li>Record issue details, permission to enter, pets, photos, access notes, and safety concerns.</li>
+            <li>Assign the technician or team and add any required vendor or parts notes.</li>
+            <li>Update status as work moves from new to assigned, in progress, waiting, or complete.</li>
+            <li>Close only when resolution notes, charges, photos, and resident communication are complete.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section id="collections" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Balances and follow-up</p>
+          <h2>Collections</h2>
+          <p>Collections work should follow company policy, lease rules, local law, approved notice language, and documented timing. Entrata records help staff track balances, promises to pay, notices, payment plans, and escalation status.</p>
+        </div>
+        <div class="notice warning">
+          <strong>Compliance note:</strong> Collections rules can be legal and jurisdiction-specific. This guide is a workflow aid, not legal advice. Use approved company scripts, notices, and escalation paths.
+        </div>
+        <div class="status-grid">
+          <article data-status="draft"><span>Current</span><strong>Green</strong><p>No past-due action needed beyond normal monitoring.</p></article>
+          <article data-status="pending"><span>Past due</span><strong>Amber</strong><p>Review balance, pending payments, notices, and communication history.</p></article>
+          <article data-status="action"><span>Escalated</span><strong>Coral</strong><p>Manager, legal, or approved third-party process may be required.</p></article>
+          <article data-status="approved"><span>Resolved</span><strong>Teal</strong><p>Payment, adjustment, plan, or approved resolution has been documented.</p></article>
+        </div>
+        <details>
+          <summary>Collections review steps</summary>
+          <ol class="steps">
+            <li>Open the resident ledger and verify balance, pending payments, credits, deposits, and disputed items.</li>
+            <li>Review prior messages, notices, payment plans, promises, and manager notes.</li>
+            <li>Use approved communication templates and timing.</li>
+            <li>Document the outcome and next action in the resident record.</li>
+            <li>Escalate only through the approved company process.</li>
+          </ol>
+        </details>
+      </section>
+
+      <section id="accounting" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Financial operations</p>
+          <h2>Accounting and Purchasing</h2>
+          <p>Depending on configuration, Entrata may support property accounting, payables, purchasing, budgets, invoices, deposits, journal entries, bank activity, and financial reporting.</p>
+        </div>
+        <div class="quick-grid">
+          <article>
+            <h3>Resident charges and credits</h3>
+            <p>Only authorized users should post, reverse, adjust, waive, or transfer ledger activity. Each change should have a reason, supporting evidence, and approval when required.</p>
+          </article>
+          <article>
+            <h3>Invoices and payables</h3>
+            <p>Verify vendor, invoice number, property, GL coding, amount, approval status, attachments, and duplicate risk before approving or submitting payable activity.</p>
+          </article>
+          <article>
+            <h3>Deposits and batches</h3>
+            <p>Batch deposits and payment activity should reconcile to source records. Resolve exceptions before month-end close.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="reporting" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Visibility</p>
+          <h2>Search and Reporting</h2>
+          <p>Reports help teams audit activity, manage exceptions, and explain performance. The best reports have clear filters, known definitions, and a repeatable review cadence.</p>
+        </div>
+        <figure class="section-art">
+          <img src="assets/entrata-reporting.svg" alt="Synthetic training screenshot of reports and collections aging views">
+          <figcaption>Synthetic training screenshot for saved reports, aging views, and exports.</figcaption>
+        </figure>
+        <div class="report-grid">
+          <article><h3>Traffic source report</h3><p>Use to understand which marketing sources generate leads, tours, applications, and leases.</p></article>
+          <article><h3>Availability report</h3><p>Use to confirm rentable units, notice units, make-ready status, pricing, and exposure.</p></article>
+          <article><h3>Application status</h3><p>Use to find incomplete applications, screening exceptions, pending fees, and approved applicants awaiting lease.</p></article>
+          <article><h3>Delinquency aging</h3><p>Use for balance review, payment plan follow-up, notice timing, and manager escalation.</p></article>
+          <article><h3>Work order aging</h3><p>Use to identify unassigned, overdue, waiting-parts, vendor, emergency, and reopened requests.</p></article>
+          <article><h3>Renewal exposure</h3><p>Use to track expirations, renewal offers, signed renewals, notices, and retention risk.</p></article>
+          <article><h3>Ledger audit</h3><p>Use to review manual adjustments, reversals, write-offs, deposits, payment reversals, and user activity.</p></article>
+          <article><h3>ResidentPortal adoption</h3><p>Use to monitor registration, online payments, autopay, service requests, and message engagement.</p></article>
+        </div>
+        <div class="report-builder interactive-panel" aria-labelledby="reportBuilderTitle">
+          <div class="interactive-copy">
+            <p class="mini-label">Report setup</p>
+            <h3 id="reportBuilderTitle">Filter Builder by Use Case</h3>
+            <p>Choose the report family that matches the question you are trying to answer. The best report is the one with the right filters and a clear follow-up owner.</p>
+          </div>
+          <div class="tab-buttons" role="tablist" aria-label="Report families">
+            <button class="active" type="button" data-report-tab="leasing">Leasing</button>
+            <button type="button" data-report-tab="ledger">Ledger</button>
+            <button type="button" data-report-tab="maintenance">Maintenance</button>
+            <button type="button" data-report-tab="collections">Collections</button>
+          </div>
+          <article class="report-tab-panel" aria-live="polite">
+            <span id="reportPanelEyebrow">Leasing</span>
+            <h4 id="reportPanelTitle">Pipeline and conversion</h4>
+            <p id="reportPanelText">Use leasing reports to find where prospects are slowing down and whether follow-up is being completed on time.</p>
+            <ul id="reportPanelList">
+              <li>Filter by property, source, lead date, tour date, application date, and current status.</li>
+              <li>Compare lead-to-tour, tour-to-application, and application-to-lease movement.</li>
+              <li>Review open next actions before assuming a lead is inactive.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="mobile" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Mobile work</p>
+          <h2>Mobile and SiteTablet</h2>
+          <p>Mobile and tablet access can support tours, inspections, maintenance updates, photos, package notes, and quick task review. Access should be role-based and device security should be enforced.</p>
+        </div>
+        <div class="two-column">
+          <div>
+            <h3>Good mobile use</h3>
+            <p>Use mobile tools when they improve onsite accuracy: photo evidence, inspection checklists, work order updates, make-ready status, and tour notes entered while details are fresh.</p>
+          </div>
+          <div>
+            <h3>Security expectations</h3>
+            <p>Use approved devices, lock screens, MFA or SSO when required, and avoid downloading resident data outside approved apps. Report lost devices immediately.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="integrations" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Connected systems</p>
+          <h2>Integrations and App Store</h2>
+          <p>Entrata integrations can connect resident, property, leasing, payment, marketing, utility, screening, document, and vendor tools. Users should understand what data is shared and who owns the relationship.</p>
+        </div>
+        <figure class="section-art">
+          <img src="assets/entrata-appstore.svg" alt="Synthetic diagram of an Entrata-style integration authorization flow">
+          <figcaption>Synthetic training diagram inspired by standard app authorization concepts; verify your exact integration process internally.</figcaption>
+        </figure>
+        <details open>
+          <summary>Integration review checklist</summary>
+          <ul>
+            <li>Business owner and support owner are identified.</li>
+            <li>Property scope and data scope are approved.</li>
+            <li>Resident-facing impacts are understood.</li>
+            <li>Authentication, vendor access, and expiration are documented.</li>
+            <li>Testing, rollback, and audit trail expectations are clear.</li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="troubleshooting" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Fix common issues</p>
+          <h2>Troubleshooting</h2>
+          <p>When something looks wrong, first confirm context, filters, permissions, duplicate records, pending syncs, and whether another module owns the data.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Issue</th><th>Check first</th><th>Typical owner</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Cannot find a resident</td><td>Property, archived status, prior name, transfer, unit history, duplicate records.</td><td>Leasing or resident services.</td></tr>
+              <tr><td>Balance looks wrong</td><td>Pending payments, reversals, deposits, manual charges, move-in setup, concessions.</td><td>Accounting or property manager.</td></tr>
+              <tr><td>Work order not visible</td><td>Status, assigned team, date filters, property, resident portal submission, permissions.</td><td>Maintenance supervisor.</td></tr>
+              <tr><td>Applicant stuck</td><td>Missing documents, screening status, payment, guarantor, quote mismatch, policy hold.</td><td>Leasing manager.</td></tr>
+              <tr><td>Report does not match</td><td>Date range, definitions, properties, user permissions, scheduled report settings.</td><td>Reporting/admin team.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="glossary" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Reference</p>
+          <h2>Glossary</h2>
+        </div>
+        <div class="glossary">
+          <article><h3>Applicant</h3><p>A person applying for residency, often connected to screening, documents, and application fees.</p></article>
+          <article><h3>Guest card</h3><p>A prospect or lead record used to track preferences, source, communications, tours, and follow-up.</p></article>
+          <article><h3>Ledger</h3><p>The resident account record showing charges, credits, payments, deposits, balances, and adjustments.</p></article>
+          <article><h3>Make-ready</h3><p>The operational process of preparing a unit for move-in, often involving inspections, cleaning, repairs, and status updates.</p></article>
+          <article><h3>ResidentPortal</h3><p>Resident-facing self-service experience for payments, maintenance, documents, messages, and account activity when enabled.</p></article>
+          <article><h3>Work order</h3><p>A maintenance request or service task with category, priority, assignment, notes, photos, and completion status.</p></article>
+        </div>
+      </section>
+
+      <section id="governance" class="guide-section">
+        <div class="section-heading">
+          <p class="section-label">Control mindset</p>
+          <h2>Governance and Good Practice</h2>
+          <p>A strong Entrata guide should teach the workflow and the control mindset. The goal is not just to click the right button; it is to create clean, fair, auditable property records.</p>
+        </div>
+        <div class="principles">
+          <article><h3>Accuracy</h3><p>Use the correct person, property, unit, amount, date, status, and module before saving.</p></article>
+          <article><h3>Privacy</h3><p>Limit sensitive details to approved fields, documents, and restricted workflows.</p></article>
+          <article><h3>Fairness</h3><p>Follow approved leasing, screening, collections, and resident communication policies consistently.</p></article>
+          <article><h3>Auditability</h3><p>Leave a clear record of actions, approvals, documents, and next steps.</p></article>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Expanded guide image" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close image viewer">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImage" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <div id="tileDetailModal" class="tile-detail-modal" role="dialog" aria-modal="true" aria-labelledby="tileDetailTitle" hidden>
+    <article class="tile-detail-card">
+      <button id="tileDetailClose" class="tile-detail-close" type="button" aria-label="Close detail panel">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <p id="tileDetailSection" class="mini-label"></p>
+      <h3 id="tileDetailTitle"></h3>
+      <p id="tileDetailBody"></p>
+      <ul id="tileDetailList"></ul>
+    </article>
+  </div>
+
+  <footer class="footer">
+    <p>Designed and created by Shane Shields as an HTML5 guide. Hosted on GitHub.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

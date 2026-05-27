@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic Entrata integration screenshot</title>
+  <desc id="desc">A sample integration diagram showing an application, authorization, property data, and vendor connection.</desc>
+  <rect width="1200" height="720" rx="26" fill="#eef6f7"/>
+  <rect x="84" y="72" width="1032" height="564" rx="24" fill="#fff" stroke="#d7e3e5"/>
+  <text x="126" y="130" fill="#162022" font-family="Arial" font-size="28" font-weight="900">App Store and Integrations</text>
+  <text x="126" y="164" fill="#5b676b" font-family="Arial" font-size="16">Publish-safe diagram based on typical authorization flow concepts</text>
+  <g transform="translate(138 230)">
+    <rect width="190" height="150" rx="18" fill="#e9f4f8" stroke="#bfd3d8"/>
+    <text x="95" y="66" text-anchor="middle" fill="#245c7a" font-family="Arial" font-size="20" font-weight="900">Property User</text>
+    <text x="95" y="96" text-anchor="middle" fill="#5b676b" font-family="Arial" font-size="14">reviews access</text>
+  </g>
+  <path d="M342 305h130" stroke="#b9ccca" stroke-width="8" stroke-linecap="round"/>
+  <g transform="translate(486 230)">
+    <rect width="228" height="150" rx="18" fill="#f9f2e6" stroke="#ead2a6"/>
+    <text x="114" y="58" text-anchor="middle" fill="#c97918" font-family="Arial" font-size="20" font-weight="900">Authorization</text>
+    <text x="114" y="90" text-anchor="middle" fill="#5b676b" font-family="Arial" font-size="14">scopes and consent</text>
+  </g>
+  <path d="M728 305h130" stroke="#b9ccca" stroke-width="8" stroke-linecap="round"/>
+  <g transform="translate(872 230)">
+    <rect width="190" height="150" rx="18" fill="#ecf5ea" stroke="#c9dcbc"/>
+    <text x="95" y="58" text-anchor="middle" fill="#5b7f3a" font-family="Arial" font-size="20" font-weight="900">Vendor App</text>
+    <text x="95" y="90" text-anchor="middle" fill="#5b676b" font-family="Arial" font-size="14">receives approved data</text>
+  </g>
+  <rect x="252" y="456" width="696" height="82" rx="18" fill="#f7faf9" stroke="#d7e3e5"/>
+  <text x="290" y="505" fill="#162022" font-family="Arial" font-size="18" font-weight="800">Access review should confirm: property scope, data type, business owner, vendor purpose, expiration, and audit trail.</text>
+</svg>

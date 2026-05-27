@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic Entrata resident ledger screenshot</title>
+  <desc id="desc">A sample resident profile with balances, ledger transactions, documents, and portal status.</desc>
+  <rect width="1200" height="720" rx="26" fill="#eef6f7"/>
+  <rect x="64" y="52" width="1072" height="616" rx="18" fill="#fff" stroke="#d7e3e5"/>
+  <rect x="64" y="52" width="1072" height="58" rx="18" fill="#245c7a"/>
+  <text x="100" y="88" fill="#fff" font-family="Arial" font-size="22" font-weight="800">Resident Profile</text>
+  <rect x="96" y="140" width="290" height="488" rx="14" fill="#f7faf9" stroke="#d7e3e5"/>
+  <circle cx="142" cy="190" r="30" fill="#245c7a"/><text x="142" y="200" text-anchor="middle" fill="#fff" font-family="Arial" font-size="24" font-weight="800">R</text>
+  <text x="188" y="184" fill="#162022" font-family="Arial" font-size="20" font-weight="800">Resident Summary</text>
+  <text x="188" y="210" fill="#5b676b" font-family="Arial" font-size="14">Unit 3204 · Active</text>
+  <rect x="124" y="258" width="220" height="44" rx="10" fill="#fff" stroke="#dbe6e5"/><text x="142" y="286" fill="#5b676b" font-family="Arial" font-size="14">Lease: 08/01 - 07/31</text>
+  <rect x="124" y="322" width="220" height="44" rx="10" fill="#fff" stroke="#dbe6e5"/><text x="142" y="350" fill="#5b676b" font-family="Arial" font-size="14">Portal: Registered</text>
+  <rect x="124" y="386" width="220" height="98" rx="10" fill="#e9f4f8" stroke="#bfd3d8"/>
+  <text x="142" y="422" fill="#245c7a" font-family="Arial" font-size="14" font-weight="800">Current Balance</text>
+  <text x="142" y="462" fill="#162022" font-family="Arial" font-size="34" font-weight="900">$1,482.00</text>
+  <rect x="418" y="140" width="682" height="320" rx="14" fill="#fff" stroke="#d7e3e5"/>
+  <text x="450" y="182" fill="#162022" font-family="Arial" font-size="20" font-weight="800">Ledger Activity</text>
+  <g font-family="Arial" font-size="14">
+    <rect x="450" y="214" width="610" height="42" rx="8" fill="#f7faf9"/><text x="470" y="240" fill="#5b676b">Rent charge</text><text x="880" y="240" fill="#162022" font-weight="800">$1,425.00</text>
+    <rect x="450" y="268" width="610" height="42" rx="8" fill="#fff"/><text x="470" y="294" fill="#5b676b">Utility charge</text><text x="890" y="294" fill="#162022" font-weight="800">$57.00</text>
+    <rect x="450" y="322" width="610" height="42" rx="8" fill="#f7faf9"/><text x="470" y="348" fill="#5b676b">Online payment</text><text x="888" y="348" fill="#5b7f3a" font-weight="800">-$850.00</text>
+    <rect x="450" y="376" width="610" height="42" rx="8" fill="#fff"/><text x="470" y="402" fill="#5b676b">Pending autopay</text><text x="890" y="402" fill="#c97918" font-weight="800">$632.00</text>
+  </g>
+  <rect x="418" y="492" width="318" height="136" rx="14" fill="#f7faf9" stroke="#d7e3e5"/>
+  <text x="450" y="532" fill="#162022" font-family="Arial" font-size="18" font-weight="800">Documents</text>
+  <rect x="450" y="556" width="222" height="12" rx="6" fill="#dbe6e5"/><rect x="450" y="586" width="182" height="12" rx="6" fill="#dbe6e5"/>
+  <rect x="768" y="492" width="332" height="136" rx="14" fill="#f7faf9" stroke="#d7e3e5"/>
+  <text x="800" y="532" fill="#162022" font-family="Arial" font-size="18" font-weight="800">Resident Notes</text>
+  <rect x="800" y="556" width="230" height="12" rx="6" fill="#dbe6e5"/><rect x="800" y="586" width="260" height="12" rx="6" fill="#dbe6e5"/>
+</svg>

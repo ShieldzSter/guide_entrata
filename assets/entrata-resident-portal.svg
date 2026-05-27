@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic Entrata resident portal screenshot</title>
+  <desc id="desc">A sample resident self-service portal showing payments, maintenance, documents, and messages.</desc>
+  <rect width="1200" height="720" rx="26" fill="#eef6f7"/>
+  <rect x="92" y="62" width="1016" height="594" rx="28" fill="#fff" stroke="#d7e3e5"/>
+  <rect x="92" y="62" width="1016" height="86" rx="28" fill="#245c7a"/>
+  <text x="138" y="116" fill="#fff" font-family="Arial" font-size="28" font-weight="900">ResidentPortal</text>
+  <rect x="138" y="188" width="294" height="384" rx="18" fill="#f7faf9" stroke="#d7e3e5"/>
+  <text x="170" y="230" fill="#162022" font-family="Arial" font-size="20" font-weight="800">Balance</text>
+  <text x="170" y="292" fill="#162022" font-family="Arial" font-size="46" font-weight="900">$632.00</text>
+  <rect x="170" y="326" width="218" height="46" rx="23" fill="#245c7a"/>
+  <text x="279" y="355" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="800">Make Payment</text>
+  <rect x="170" y="404" width="218" height="16" rx="8" fill="#dbe6e5"/><rect x="170" y="438" width="174" height="16" rx="8" fill="#dbe6e5"/>
+  <g transform="translate(470 188)">
+    <rect width="270" height="174" rx="18" fill="#e9f4f8" stroke="#bfd3d8"/>
+    <text x="28" y="48" fill="#245c7a" font-family="Arial" font-size="18" font-weight="900">Maintenance</text>
+    <rect x="28" y="78" width="210" height="14" rx="7" fill="#b9ccca"/><rect x="28" y="110" width="162" height="14" rx="7" fill="#b9ccca"/>
+    <rect y="210" width="270" height="174" rx="18" fill="#f9f2e6" stroke="#ead2a6"/>
+    <text x="28" y="258" fill="#c97918" font-family="Arial" font-size="18" font-weight="900">Documents</text>
+    <rect x="28" y="288" width="210" height="14" rx="7" fill="#dcc79b"/><rect x="28" y="320" width="176" height="14" rx="7" fill="#dcc79b"/>
+  </g>
+  <g transform="translate(778 188)">
+    <rect width="270" height="174" rx="18" fill="#ecf5ea" stroke="#c9dcbc"/>
+    <text x="28" y="48" fill="#5b7f3a" font-family="Arial" font-size="18" font-weight="900">Messages</text>
+    <rect x="28" y="78" width="210" height="14" rx="7" fill="#c7d8be"/><rect x="28" y="110" width="152" height="14" rx="7" fill="#c7d8be"/>
+    <rect y="210" width="270" height="174" rx="18" fill="#fdf0ef" stroke="#e6beb9"/>
+    <text x="28" y="258" fill="#c7514a" font-family="Arial" font-size="18" font-weight="900">Package Alert</text>
+    <rect x="28" y="288" width="210" height="14" rx="7" fill="#dfbbb7"/><rect x="28" y="320" width="188" height="14" rx="7" fill="#dfbbb7"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic Entrata maintenance screenshot</title>
+  <desc id="desc">A sample maintenance board with service requests, priority, assignment, and completion notes.</desc>
+  <rect width="1200" height="720" rx="26" fill="#f2f7f5"/>
+  <rect x="66" y="52" width="1068" height="616" rx="18" fill="#fff" stroke="#d7e3e5"/>
+  <rect x="66" y="52" width="1068" height="58" rx="18" fill="#245c7a"/>
+  <text x="102" y="88" fill="#fff" font-family="Arial" font-size="22" font-weight="800">Maintenance Work Orders</text>
+  <g transform="translate(104 142)">
+    <rect width="316" height="470" rx="14" fill="#f7faf9" stroke="#d7e3e5"/>
+    <text x="26" y="42" fill="#162022" font-family="Arial" font-size="20" font-weight="800">New Requests</text>
+    <rect x="26" y="74" width="264" height="82" rx="10" fill="#fff" stroke="#dbe6e5"/>
+    <text x="44" y="106" fill="#162022" font-family="Arial" font-size="15" font-weight="800">AC not cooling</text><text x="44" y="132" fill="#c7514a" font-family="Arial" font-size="13">High · Unit 2208</text>
+    <rect x="26" y="174" width="264" height="82" rx="10" fill="#fff" stroke="#dbe6e5"/>
+    <text x="44" y="206" fill="#162022" font-family="Arial" font-size="15" font-weight="800">Sink leak</text><text x="44" y="232" fill="#c97918" font-family="Arial" font-size="13">Medium · Unit 118</text>
+    <rect x="26" y="274" width="264" height="82" rx="10" fill="#fff" stroke="#dbe6e5"/>
+    <text x="44" y="306" fill="#162022" font-family="Arial" font-size="15" font-weight="800">Gate remote</text><text x="44" y="332" fill="#5b7f3a" font-family="Arial" font-size="13">Low · Common area</text>
+  </g>
+  <g transform="translate(452 142)">
+    <rect width="316" height="470" rx="14" fill="#f7faf9" stroke="#d7e3e5"/>
+    <text x="26" y="42" fill="#162022" font-family="Arial" font-size="20" font-weight="800">Assigned</text>
+    <rect x="26" y="74" width="264" height="112" rx="10" fill="#e9f4f8" stroke="#bfd3d8"/>
+    <text x="44" y="106" fill="#162022" font-family="Arial" font-size="15" font-weight="800">Dishwasher repair</text><text x="44" y="132" fill="#245c7a" font-family="Arial" font-size="13">Assigned to Alex</text><rect x="44" y="150" width="188" height="10" rx="5" fill="#b9ccca"/>
+    <rect x="26" y="212" width="264" height="112" rx="10" fill="#fff" stroke="#dbe6e5"/>
+    <text x="44" y="244" fill="#162022" font-family="Arial" font-size="15" font-weight="800">Make-ready punch</text><text x="44" y="270" fill="#245c7a" font-family="Arial" font-size="13">Assigned to team</text><rect x="44" y="288" width="220" height="10" rx="5" fill="#dbe6e5"/>
+  </g>
+  <g transform="translate(800 142)">
+    <rect width="296" height="470" rx="14" fill="#f7faf9" stroke="#d7e3e5"/>
+    <text x="26" y="42" fill="#162022" font-family="Arial" font-size="20" font-weight="800">Completed</text>
+    <rect x="26" y="74" width="244" height="90" rx="10" fill="#ecf5ea" stroke="#c9dcbc"/>
+    <text x="44" y="108" fill="#162022" font-family="Arial" font-size="15" font-weight="800">Smoke detector</text><text x="44" y="134" fill="#5b7f3a" font-family="Arial" font-size="13">Completed with photo</text>
+    <rect x="26" y="184" width="244" height="90" rx="10" fill="#ecf5ea" stroke="#c9dcbc"/>
+    <text x="44" y="218" fill="#162022" font-family="Arial" font-size="15" font-weight="800">Trash compactor</text><text x="44" y="244" fill="#5b7f3a" font-family="Arial" font-size="13">Closed by supervisor</text>
+  </g>
+</svg>

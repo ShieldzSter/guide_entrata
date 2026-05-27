@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic Entrata reporting screenshot</title>
+  <desc id="desc">A sample reporting and collections dashboard with saved reports, delinquency aging, and export controls.</desc>
+  <rect width="1200" height="720" rx="26" fill="#f3f7f6"/>
+  <rect x="64" y="52" width="1072" height="616" rx="18" fill="#fff" stroke="#d7e3e5"/>
+  <rect x="64" y="52" width="1072" height="58" rx="18" fill="#245c7a"/>
+  <text x="100" y="88" fill="#fff" font-family="Arial" font-size="22" font-weight="800">Reports and Collections</text>
+  <rect x="96" y="142" width="260" height="486" rx="14" fill="#f7faf9" stroke="#d7e3e5"/>
+  <text x="124" y="184" fill="#162022" font-family="Arial" font-size="20" font-weight="800">Saved Views</text>
+  <g fill="#fff" stroke="#dbe6e5">
+    <rect x="124" y="214" width="200" height="40" rx="8"/><rect x="124" y="270" width="200" height="40" rx="8"/><rect x="124" y="326" width="200" height="40" rx="8"/><rect x="124" y="382" width="200" height="40" rx="8"/>
+  </g>
+  <g fill="#5b676b" font-family="Arial" font-size="14">
+    <text x="142" y="240">Delinquency aging</text><text x="142" y="296">Renewal exposure</text><text x="142" y="352">Traffic sources</text><text x="142" y="408">Open work orders</text>
+  </g>
+  <rect x="390" y="142" width="710" height="196" rx="14" fill="#fff" stroke="#d7e3e5"/>
+  <text x="422" y="182" fill="#162022" font-family="Arial" font-size="20" font-weight="800">Collections Aging</text>
+  <g transform="translate(430 212)">
+    <rect width="78" height="82" rx="10" fill="#e9f4f8"/><rect x="104" y="32" width="78" height="50" rx="10" fill="#f9f2e6"/><rect x="208" y="14" width="78" height="68" rx="10" fill="#fdf0ef"/><rect x="312" y="44" width="78" height="38" rx="10" fill="#ecf5ea"/><rect x="416" y="24" width="78" height="58" rx="10" fill="#eef7f6"/>
+  </g>
+  <g fill="#5b676b" font-family="Arial" font-size="13">
+    <text x="430" y="318">0-30</text><text x="534" y="318">31-60</text><text x="638" y="318">61-90</text><text x="742" y="318">Payment Plan</text><text x="846" y="318">Legal</text>
+  </g>
+  <rect x="390" y="372" width="710" height="256" rx="14" fill="#fff" stroke="#d7e3e5"/>
+  <text x="422" y="414" fill="#162022" font-family="Arial" font-size="20" font-weight="800">Report Results</text>
+  <g font-family="Arial" font-size="14">
+    <rect x="422" y="444" width="628" height="34" rx="7" fill="#f7faf9"/><text x="442" y="467" fill="#5b676b">Unit 1103 · $420 · Promise to pay</text>
+    <rect x="422" y="490" width="628" height="34" rx="7" fill="#fff"/><text x="442" y="513" fill="#5b676b">Unit 2208 · $1,210 · Notice sent</text>
+    <rect x="422" y="536" width="628" height="34" rx="7" fill="#f7faf9"/><text x="442" y="559" fill="#5b676b">Unit 305 · $175 · Follow-up</text>
+    <rect x="422" y="582" width="628" height="34" rx="7" fill="#fff"/><text x="442" y="605" fill="#5b676b">Unit 410 · $880 · Manager review</text>
+  </g>
+</svg>
